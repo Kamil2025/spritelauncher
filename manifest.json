@@ -1,7 +1,10 @@
 {
   "stats": { "downloads": 21, "online": 2 },
-  "mods": [],
-  "tabs": { "project": [], "popular": [], "server": [], "fun": [] },
+  "mods": [
+    { "id": "easystreets-1.0", "n": "Easy Streets", "v": "1.0", "s": "264 КБ", "dl": 0,
+      "d": "Дороги, знаки, тратуары и т.д", "u": "https://github.com/Kamil2025/spritelauncher/releases/download/easystreets-1.0/easystreets-1.0.jar" }
+  ],
+  "tabs": { "project": [easystreets-1.0], "popular": [easystreets-1.0], "server": [], "fun": [] },
   "news": [
     { "t": "Добро пожаловать в SpriteLauncher", "d": "2026-12-06", "x": "Здесь будут новости и обновления SprintLegend." }
   ]
